@@ -1,0 +1,15 @@
+{
+  "skill_name": "jest-tdd",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Quiero crear tests para la validación de candidatos. Historia de usuario: como reclutador, quiero que el sistema rechace candidatos con email inválido o teléfono en formato incorrecto, para asegurarme de que los datos son correctos antes de guardarlos. Guarda los tests en backend/src/application/__tests__/",
+      "expected_output": "Un fichero validator.test.ts en backend/src/application/__tests__/ con tests Jest que cubran validación de email inválido, teléfono incorrecto, camino feliz, y casos límite. Los tests deben usar describe/it, Arrange-Act-Assert, y ejecutarse sin necesitar base de datos."
+    },
+    {
+      "id": 1,
+      "prompt": "Escribe tests TDD para el servicio addCandidate. Historia: como reclutador quiero poder añadir un nuevo candidato con nombre, email y opcionalmente educación y experiencia laboral, para que quede guardado en la base de datos. Guarda los tests en backend/src/application/__tests__/",
+      "expected_output": "Un fichero candidateService.test.ts en backend/src/application/__tests__/ con tests Jest que mockeen Prisma, cubran el camino feliz, email duplicado (P2002), y guardado de relaciones. Los tests deben ser unitarios y no necesitar base de datos real."
+    }
+  ]
+}

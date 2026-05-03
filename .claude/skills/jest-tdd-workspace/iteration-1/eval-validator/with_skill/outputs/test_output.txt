@@ -1,0 +1,11 @@
+watchman warning: Recrawled this watch 3 times, most recently because:
+MustScanSubDirs UserDroppedTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del '/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior' ; watchman watch-project '/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior'`
+
+Test Suites: 1 passed, 1 total
+Tests:       23 passed, 23 total
+Snapshots:   0 total
+Time:        0.641 s
+Ran all test suites matching backend/src/application/__tests__/validator.test.ts.

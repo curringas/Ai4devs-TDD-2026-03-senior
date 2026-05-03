@@ -1,0 +1,607 @@
+watchman warning: Recrawled this watch 3 times, most recently because:
+MustScanSubDirs UserDroppedTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del '/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior' ; watchman watch-project '/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior'`
+
+  console.log
+    TypeError: prisma.candidate.update is not a function
+        at Candidate.<anonymous> (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:79:47)
+        at step (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:33:23)
+        at Object.next (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:14:53)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:4:12)
+        at Candidate.save (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/domain/models/Candidate.ts:55:16)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:16:48
+        at step (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:33:23)
+        at Object.next (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:14:53)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:4:12)
+        at addCandidate (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/services/candidateService.ts:7:54)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:748:40
+        at step (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:48:23)
+        at Object.next (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:29:53)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:23:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:19:12)
+        at Object.<anonymous> (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/backend/src/application/__tests__/candidateService.test.ts:733:89)
+        at Promise.finally.completed (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:1557:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:1497:10)
+        at _callCircusTest (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:1007:40)
+        at processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at _runTest (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:947:3)
+        at /Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:849:7
+        at _runTestsForDescribeBlock (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:862:11)
+        at _runTestsForDescribeBlock (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at _runTestsForDescribeBlock (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at run (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:761:3)
+        at runAndTransformResultsToJestFormat (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/jestAdapterInit.js:1918:21)
+        at jestAdapter (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-circus/build/runner.js:101:19)
+        at runTestInternal (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-runner/build/index.js:275:16)
+        at runTest (/Users/curro/Developer/AI4DEV/modulo7/Ai4devs-TDD-2026-03-senior/node_modules/jest-runner/build/index.js:343:7)
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:84:25)
+
+FAIL backend/src/application/__tests__/candidateService.test.ts
+  ● addCandidate › cuando recibe datos válidos con solo los campos requeridos › debería guardar el candidato y devolver el registro creado
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:113:40
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:104:70)
+
+  ● addCandidate › cuando recibe datos válidos con solo los campos requeridos › debería llamar a prisma.candidate.create exactamente una vez
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:132:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:123:72)
+
+  ● addCandidate › cuando recibe datos válidos con solo los campos requeridos › no debería crear ninguna educación ni experiencia si no se proporcionan
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:147:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:138:83)
+
+  ● addCandidate › cuando recibe datos válidos con educación opcional › debería guardar el candidato junto con su educación
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:178:40
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:161:63)
+
+  ● addCandidate › cuando recibe datos válidos con educación opcional › debería guardar múltiples registros de educación
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:209:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:186:60)
+
+  ● addCandidate › cuando recibe datos válidos con educación opcional › debería asociar cada educación al candidato recién creado mediante candidateId
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:231:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:215:90)
+
+  ● addCandidate › cuando recibe datos válidos con experiencia laboral opcional › debería guardar el candidato junto con su experiencia laboral
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:261:40
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:244:73)
+
+  ● addCandidate › cuando recibe datos válidos con experiencia laboral opcional › debería guardar múltiples registros de experiencia laboral
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:291:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:269:70)
+
+  ● addCandidate › cuando recibe datos válidos con experiencia laboral opcional › debería asociar cada experiencia al candidato recién creado mediante candidateId
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:313:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:297:92)
+
+  ● addCandidate › cuando recibe datos válidos con educación y experiencia laboral › debería guardar el candidato con todos los datos relacionados
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:351:40
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:326:73)
+
+  ● addCandidate › cuando recibe datos válidos con CV › debería guardar el CV del candidato
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:376:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:366:47)
+
+  ● addCandidate › cuando recibe datos válidos con CV › no debería guardar el CV cuando el objeto cv está vacío
+
+    TypeError: prisma.candidate.create is not a function
+
+       96 |             // Crear un nuevo candidato
+       97 |             try {
+    >  98 |                 const result = await prisma.candidate.create({
+          |                                                       ^
+       99 |                     data: candidateData
+      100 |                 });
+      101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:392:25
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:382:67)
+
+  ● addCandidate › cuando el teléfono tiene un formato válido (empieza por 6) › debería guardar el candidato sin errores
+
+    expect(received).resolves.toBeDefined()
+
+    Received promise rejected instead of resolved
+    Rejected to value: [TypeError: prisma.candidate.create is not a function]
+
+      508 |
+      509 |       // Act & Assert
+    > 510 |       await expect(addCandidate(candidateData)).resolves.toBeDefined();
+          |             ^
+      511 |     });
+      512 |   });
+      513 |
+
+      at expect (node_modules/expect/build/index.js:2116:15)
+      at backend/src/application/__tests__/candidateService.test.ts:510:13
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:500:52)
+
+  ● addCandidate › cuando el email ya existe en la base de datos › debería lanzar un error indicando que el email está duplicado
+
+    expect(received).rejects.toThrow(expected)
+
+    Expected substring: "The email already exists in the database"
+    Received message:   "prisma.candidate.create is not a function"
+
+           96 |             // Crear un nuevo candidato
+           97 |             try {
+        >  98 |                 const result = await prisma.candidate.create({
+              |                                                       ^
+           99 |                     data: candidateData
+          100 |                 });
+          101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:705:32
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:693:73)
+      at Object.toThrow (node_modules/expect/build/index.js:2155:20)
+      at backend/src/application/__tests__/candidateService.test.ts:705:57
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:693:73)
+
+  ● addCandidate › cuando ocurre un error desconocido en la base de datos › debería relanzar el error original
+
+    expect(received).rejects.toThrow(expected)
+
+    Expected substring: "Unexpected DB failure"
+    Received message:   "prisma.candidate.create is not a function"
+
+           96 |             // Crear un nuevo candidato
+           97 |             try {
+        >  98 |                 const result = await prisma.candidate.create({
+              |                                                       ^
+           99 |                     data: candidateData
+          100 |                 });
+          101 |                 return result;
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:98:55)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:724:32
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:712:46)
+      at Object.toThrow (node_modules/expect/build/index.js:2155:20)
+      at backend/src/application/__tests__/candidateService.test.ts:724:57
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:712:46)
+
+  ● addCandidate › cuando se actualiza un candidato existente (con id) › debería ignorar la validación de campos obligatorios y actualizar el registro
+
+    TypeError: prisma.candidate.update is not a function
+
+      77 |             // Actualizar un candidato existente
+      78 |             try {
+    > 79 |                 return await prisma.candidate.update({
+         |                                               ^
+      80 |                     where: { id: this.id },
+      81 |                     data: candidateData
+      82 |                 });
+
+      at Candidate.<anonymous> (backend/src/domain/models/Candidate.ts:79:47)
+      at step (backend/src/domain/models/Candidate.ts:33:23)
+      at Object.next (backend/src/domain/models/Candidate.ts:14:53)
+      at backend/src/domain/models/Candidate.ts:8:71
+      at __awaiter (backend/src/domain/models/Candidate.ts:4:12)
+      at Candidate.save (backend/src/domain/models/Candidate.ts:55:16)
+      at backend/src/application/services/candidateService.ts:16:48
+      at step (backend/src/application/services/candidateService.ts:33:23)
+      at Object.next (backend/src/application/services/candidateService.ts:14:53)
+      at backend/src/application/services/candidateService.ts:8:71
+      at __awaiter (backend/src/application/services/candidateService.ts:4:12)
+      at addCandidate (backend/src/application/services/candidateService.ts:7:54)
+      at backend/src/application/__tests__/candidateService.test.ts:748:40
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:733:89)
+
+  ● addCandidate › cuando el nombre contiene caracteres especiales del español › debería aceptar nombres con tildes y eñes
+
+    expect(received).resolves.toBeDefined()
+
+    Received promise rejected instead of resolved
+    Rejected to value: [TypeError: prisma.candidate.create is not a function]
+
+      768 |
+      769 |       // Act & Assert
+    > 770 |       await expect(addCandidate(candidateData)).resolves.toBeDefined();
+          |             ^
+      771 |     });
+      772 |
+      773 |     it('debería aceptar apellidos con Ñ mayúscula', async () => {
+
+      at expect (node_modules/expect/build/index.js:2116:15)
+      at backend/src/application/__tests__/candidateService.test.ts:770:13
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:761:53)
+
+  ● addCandidate › cuando el nombre contiene caracteres especiales del español › debería aceptar apellidos con Ñ mayúscula
+
+    expect(received).resolves.toBeDefined()
+
+    Received promise rejected instead of resolved
+    Rejected to value: [TypeError: prisma.candidate.create is not a function]
+
+      780 |
+      781 |       // Act & Assert
+    > 782 |       await expect(addCandidate(candidateData)).resolves.toBeDefined();
+          |             ^
+      783 |     });
+      784 |   });
+      785 | });
+
+      at expect (node_modules/expect/build/index.js:2116:15)
+      at backend/src/application/__tests__/candidateService.test.ts:782:13
+      at step (backend/src/application/__tests__/candidateService.test.ts:48:23)
+      at Object.next (backend/src/application/__tests__/candidateService.test.ts:29:53)
+      at backend/src/application/__tests__/candidateService.test.ts:23:71
+      at __awaiter (backend/src/application/__tests__/candidateService.test.ts:19:12)
+      at Object.<anonymous> (backend/src/application/__tests__/candidateService.test.ts:773:53)
+
+Test Suites: 1 failed, 1 total
+Tests:       18 failed, 16 passed, 34 total
+Snapshots:   0 total
+Time:        0.707 s
+Ran all test suites matching backend/src/application/__tests__/candidateService.test.ts.
